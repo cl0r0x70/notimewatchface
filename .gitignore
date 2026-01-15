@@ -1,0 +1,12 @@
+# Connect IQ build artifacts
+bin/
+*.prg
+*.prg.debug.xml
+
+# Eclipse
+.settings/
+.project
+.classpath
+
+# macOS
+.DS_Store
